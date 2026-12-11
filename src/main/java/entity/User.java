@@ -75,8 +75,15 @@ public class User {
         return role;
     }
 
+    public void logesh(){
+        System.out.print("logesg2");
+
+    }
+
+
     public void setRole(Role role) {
         this.role = role;
         System.out.print("Logesh");
+        System.out.print("logesg1");
     }
 }
